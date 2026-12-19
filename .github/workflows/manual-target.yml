@@ -1,0 +1,9 @@
+name: Manual target
+on: workflow_dispatch
+permissions: {}
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: echo manual-target
